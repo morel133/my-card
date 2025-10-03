@@ -1,0 +1,47 @@
+body {
+  margin: 20px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffddd2;
+}
+
+.avatar,
+.avatar-2 {
+  width: 150px;
+  box-shadow: 2px 2px 12px black;
+  border-radius: 100%;
+  transition: 0.4s;
+}
+.avatar:hover,
+.avatar-2:hover {
+  border-radius: 0%;
+  transition-duration: 0.2s;
+  width: 230px;
+}
+
+.info {
+  padding-top: 27px;
+}
+.card:hover {
+  width: 900px;
+  transition-duration: 0.2s;
+}
+.card {
+  font-size: 18px;
+  width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  background: #006d77;
+  color: #edf6f9;
+  border: 4px solid #e29578;
+  border-radius: 30px;
+  text-shadow: 2px 2px 10px #83c5be;
+  transition: 0.2s;
+}
+
+.border-blue {
+  border: 1px dotted blue;
+}
